@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="GameZone - منصة ألعاب متصفح مجانية، ألعاب جري وتعاون وتحديات ثنائية.">
+<title>GameZone | العب بلا حدود</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#" aria-label="GameZone"><span class="logo-icon">GZ</span><span>GAME<span>ZONE</span></span></a>
+  <form class="search-box" id="searchForm"><span>⌕</span><input id="searchInput" placeholder="ابحث عن لعبة..." autocomplete="off"><kbd>بحث</kbd></form>
+  <nav class="header-nav"><a href="#games">الألعاب</a><a href="#twoPlayers">ألعاب لاعبين</a></nav>
+  <div class="header-actions"><button class="header-btn" id="themeBtn" title="تغيير المظهر">☼</button><button class="header-btn fav-shortcut" id="favShortcut">♡ <span>المفضلة</span></button></div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-label"><i></i> مرحبًا بك في عالم اللعب</div>
+    <h1>اللعب يبدأ هنا.<br><span>اختر مغامرتك!</span></h1>
+    <p>ألعاب ممتعة مباشرة من المتصفح. تحدَّ نفسك أو العب مع أصدقائك، دون الحاجة إلى تحميل أي شيء.</p>
+    <div class="hero-actions"><a class="btn-primary" href="#games">اكتشف الألعاب <b>←</b></a><a class="btn-ghost" href="#twoPlayers">العب مع صديق ♡</a></div>
+    <div class="hero-points"><span>✓ مجانية</span><span>✓ بدون تحميل</span><span>✓ تعمل على الهاتف والحاسوب</span></div>
+  </div>
+  <div class="hero-visual" aria-hidden="true">
+    <div class="hero-ring ring-one"></div><div class="hero-ring ring-two"></div>
+    <div class="hero-orb">🎮</div>
+    <div class="float-chip chip-top">🏆 <b>تحدَّ أصدقاءك</b></div>
+    <div class="float-chip chip-bottom">⚡ <b>ابدأ اللعب الآن</b></div>
+    <div class="hero-star star-one">✦</div><div class="hero-star star-two">✧</div>
+  </div>
+</section>
+
+<section class="quick-stats">
+ <div><b>🎮</b><span><strong id="gameCount">8</strong><small>ألعاب متاحة</small></span></div>
+ <div><b>👥</b><span><strong>2 لاعبين</strong><small>تعاون وتحدي</small></span></div>
+ <div><b>⚡</b><span><strong>فوري</strong><small>لا حاجة للتثبيت</small></span></div>
+</section>
+
+<section class="section" id="games">
+ <div class="section-head"><div><small>مكتبة GameZone</small><h2>اكتشف الألعاب</h2><p>اختر لعبة وابدأ المتعة فورًا.</p></div><span class="count-pill" id="resultCount">8 ألعاب</span></div>
+ <div class="category-row" id="categories">
+  <button class="cat active" data-cat="all">✦ الكل</button><button class="cat" data-cat="action">🏃 مغامرات</button><button class="cat" data-cat="two">👥 لاعبان</button><button class="cat" data-cat="puzzle">🧩 ألغاز</button><button class="cat" data-cat="casual">⭐ خفيفة</button><button class="cat" data-cat="favorites">♡ المفضلة</button>
+ </div>
+ <div class="games-grid" id="gamesGrid"></div>
+ <div class="no-results" id="noResults" hidden><div>🔎</div><h3>لم نعثر على ألعاب</h3><p>غيّر كلمة البحث أو التصنيف.</p><button class="btn-primary" id="resetSearch">عرض كل الألعاب</button></div>
+</section>
+
+<section class="duo-banner" id="twoPlayers"><div class="duo-icon">👾</div><div><small>المتعة مضاعفة</small><h2>هل أنت وصديقك مستعدان؟</h2><p>تعاونوا للوصول إلى الهدف أو تنافسوا لمعرفة الفائز.</p></div><button class="btn-primary" id="showDuo">ألعاب اللاعبين ←</button></section>
+
+<section class="section mini-section"><div class="section-head"><div><small>قريبًا في مكتبتك</small><h2>المزيد من التحديات</h2><p>هذه النسخة تتضمن ألعابًا أصلية قابلة للعب، ويمكن توسيع المكتبة لاحقًا.</p></div></div><div class="coming-grid"><div>🚗 <b>سباق السيارات</b><small>قريبًا</small></div><div>⚽ <b>كرة القدم</b><small>قريبًا</small></div><div>🧱 <b>عالم المنصات</b><small>قريبًا</small></div></div></section>
+</main>
+
+<footer><a class="logo" href="#"><span class="logo-icon">GZ</span><span>GAME<span>ZONE</span></span></a><p>منصتك للألعاب الممتعة على المتصفح.</p><small>© <span id="year"></span> GameZone — مشروع مستقل.</small></footer>
+
+<div class="game-modal" id="gameModal" aria-hidden="true">
+ <div class="modal-shade" data-close="1"></div>
+ <section class="game-window" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <header class="game-top"><div><small id="modalCategory">لعبة</small><h2 id="modalTitle">اسم اللعبة</h2></div><div class="game-top-actions"><button id="fullscreenBtn" title="ملء الشاشة">⛶</button><button id="closeModal" title="إغلاق">×</button></div></header>
+  <div class="game-help" id="gameHelp"></div>
+  <div class="game-area" id="gameArea"></div>
+  <div class="game-bottom"><span id="gameStatus">استمتع باللعب!</span><button class="btn-small" id="restartBtn">إعادة اللعبة ↻</button></div>
+ </section>
+</div>
+<script src="app.js"></script>
+</body></html>
