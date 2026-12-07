@@ -14,19 +14,19 @@
 <body>
 <header class="site-header">
   <a class="logo" href="#" aria-label="GameZone"><span class="logo-icon">GZ</span><span>GAME<span>ZONE</span></span></a>
-  <form class="search-box" id="searchForm"><span>⌕</span><input id="searchInput" placeholder="ابحث عن لعبة..." autocomplete="off"><kbd>بحث</kbd></form>
-  <nav class="header-nav"><a href="#games">الألعاب</a><a href="#twoPlayers">ألعاب لاعبين</a></nav>
-  <div class="header-actions"><button class="header-btn" id="themeBtn" title="تغيير المظهر">☼</button><button class="header-btn fav-shortcut" id="favShortcut">♡ <span>المفضلة</span></button></div>
+  <form class="search-box" id="searchForm"><span>⌕</span><input id="searchInput" data-i18n-placeholder="searchPlaceholder" placeholder="ابحث عن لعبة..." autocomplete="off"><kbd data-i18n="searchLabel">بحث</kbd></form>
+  <nav class="header-nav"><a href="#games" data-i18n="navGames">الألعاب</a><a href="#twoPlayers" data-i18n="navDuo">ألعاب لاعبين</a></nav>
+  <div class="header-actions"><select class="language-select" id="languageSelect" aria-label="Language"><option value="ar">العربية</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select><button class="header-btn" id="themeBtn" title="تغيير المظهر">☼</button><button class="header-btn fav-shortcut" id="favShortcut">♡ <span>المفضلة</span></button></div>
 </header>
 
 <main>
 <section class="hero">
   <div class="hero-content">
-    <div class="hero-label"><i></i> مرحبًا بك في عالم اللعب</div>
-    <h1>اللعب يبدأ هنا.<br><span>اختر مغامرتك!</span></h1>
-    <p>ألعاب ممتعة مباشرة من المتصفح. تحدَّ نفسك أو العب مع أصدقائك، دون الحاجة إلى تحميل أي شيء.</p>
-    <div class="hero-actions"><a class="btn-primary" href="#games">اكتشف الألعاب <b>←</b></a><a class="btn-ghost" href="#twoPlayers">العب مع صديق ♡</a></div>
-    <div class="hero-points"><span>✓ مجانية</span><span>✓ بدون تحميل</span><span>✓ تعمل على الهاتف والحاسوب</span></div>
+    <div class="hero-label"><i></i> <span data-i18n="heroLabel">مرحبًا بك في عالم اللعب</span></div>
+    <h1><span data-i18n="heroTitle1">اللعب يبدأ هنا.</span><br><span data-i18n="heroTitle2">اختر مغامرتك!</span></h1>
+    <p data-i18n="heroDesc">ألعاب ممتعة مباشرة من المتصفح. تحدَّ نفسك أو العب مع أصدقائك، دون الحاجة إلى تحميل أي شيء.</p>
+    <div class="hero-actions"><a class="btn-primary" href="#games"><span data-i18n="discover">اكتشف الألعاب</span> <b>←</b></a><a class="btn-ghost" href="#twoPlayers" data-i18n="playFriend">العب مع صديق ♡</a></div>
+    <div class="hero-points"><span data-i18n="pointFree">✓ مجانية</span><span data-i18n="pointNoDownload">✓ بدون تحميل</span><span data-i18n="pointDevices">✓ تعمل على الهاتف والحاسوب</span></div>
   </div>
   <div class="hero-visual" aria-hidden="true">
     <div class="hero-ring ring-one"></div><div class="hero-ring ring-two"></div>
@@ -38,26 +38,28 @@
 </section>
 
 <section class="quick-stats">
- <div><b>🎮</b><span><strong id="gameCount">8</strong><small>ألعاب متاحة</small></span></div>
- <div><b>👥</b><span><strong>2 لاعبين</strong><small>تعاون وتحدي</small></span></div>
- <div><b>⚡</b><span><strong>فوري</strong><small>لا حاجة للتثبيت</small></span></div>
+ <div><b>🎮</b><span><strong id="gameCount">8</strong><small data-i18n="availableGames">ألعاب متاحة</small></span></div>
+ <div><b>👥</b><span><strong>2 لاعبين</strong><small data-i18n="duoStat">تعاون وتحدي</small></span></div>
+ <div><b>⚡</b><span><strong>فوري</strong><small data-i18n="instantStat">لا حاجة للتثبيت</small></span></div>
 </section>
 
 <section class="section" id="games">
- <div class="section-head"><div><small>مكتبة GameZone</small><h2>اكتشف الألعاب</h2><p>اختر لعبة وابدأ المتعة فورًا.</p></div><span class="count-pill" id="resultCount">8 ألعاب</span></div>
+ <div class="section-head"><div><small data-i18n="library">مكتبة GameZone</small><h2 data-i18n="discoverGames">اكتشف الألعاب</h2><p data-i18n="chooseGame">اختر لعبة وابدأ المتعة فورًا.</p></div><span class="count-pill" id="resultCount">8 ألعاب</span></div>
  <div class="category-row" id="categories">
-  <button class="cat active" data-cat="all">✦ الكل</button><button class="cat" data-cat="action">🏃 مغامرات</button><button class="cat" data-cat="two">👥 لاعبان</button><button class="cat" data-cat="puzzle">🧩 ألغاز</button><button class="cat" data-cat="casual">⭐ خفيفة</button><button class="cat" data-cat="favorites">♡ المفضلة</button>
- </div>
+  <button class="cat active" data-cat="all" data-i18n="catAll">✦ الكل</button><button class="cat" data-cat="action" data-i18n="catAdventure">🏃 مغامرات</button><button class="cat" data-cat="two" data-i18n="catTwo">👥 لاعبان</button><button class="cat" data-cat="puzzle" data-i18n="catPuzzle">🧩 ألغاز</button><button class="cat" data-cat="casual" data-i18n="catCasual">⭐ خفيفة</button><button class="cat" data-cat="favorites" data-i18n="catFavorites">♡ المفضلة</button>
+ </div><div class="category-coming"><span>🚗 <b data-i18n="cars">ألعاب السيارات</b> <small data-i18n="comingSoon">قريبًا</small></span><span>⚽ <b data-i18n="sports">ألعاب رياضية</b> <small data-i18n="comingSoon">قريبًا</small></span><span>🧱 <b data-i18n="platform">ألعاب المنصات</b> <small data-i18n="comingSoon">قريبًا</small></span></div>
  <div class="games-grid" id="gamesGrid"></div>
- <div class="no-results" id="noResults" hidden><div>🔎</div><h3>لم نعثر على ألعاب</h3><p>غيّر كلمة البحث أو التصنيف.</p><button class="btn-primary" id="resetSearch">عرض كل الألعاب</button></div>
+ <div class="no-results" id="noResults" hidden><div>🔎</div><h3 data-i18n="noGames">لم نعثر على ألعاب</h3><p data-i18n="changeSearch">غيّر كلمة البحث أو التصنيف.</p><button class="btn-primary" id="resetSearch" data-i18n="showAll">عرض كل الألعاب</button></div>
 </section>
 
-<section class="duo-banner" id="twoPlayers"><div class="duo-icon">👾</div><div><small>المتعة مضاعفة</small><h2>هل أنت وصديقك مستعدان؟</h2><p>تعاونوا للوصول إلى الهدف أو تنافسوا لمعرفة الفائز.</p></div><button class="btn-primary" id="showDuo">ألعاب اللاعبين ←</button></section>
+<section class="duo-banner" id="twoPlayers"><div class="duo-icon">👾</div><div><small data-i18n="doubleFun">المتعة مضاعفة</small><h2 data-i18n="readyFriend">هل أنت وصديقك مستعدان؟</h2><p data-i18n="duoDesc">تعاونوا للوصول إلى الهدف أو تنافسوا لمعرفة الفائز.</p></div><button class="btn-primary" id="showDuo" data-i18n="showDuo">ألعاب اللاعبين ←</button></section>
 
-<section class="section mini-section"><div class="section-head"><div><small>قريبًا في مكتبتك</small><h2>المزيد من التحديات</h2><p>هذه النسخة تتضمن ألعابًا أصلية قابلة للعب، ويمكن توسيع المكتبة لاحقًا.</p></div></div><div class="coming-grid"><div>🚗 <b>سباق السيارات</b><small>قريبًا</small></div><div>⚽ <b>كرة القدم</b><small>قريبًا</small></div><div>🧱 <b>عالم المنصات</b><small>قريبًا</small></div></div></section>
+<section class="extra-library-section"><div class="extra-library-art">🕹️</div><div class="extra-library-copy"><small data-i18n="extraEyebrow">مكتبة TayNexLabs الإضافية</small><h2 data-i18n="extraTitle">61 لعبة إضافية بانتظارك</h2><p data-i18n="extraDesc">افتح مكتبة الألعاب الإضافية واكتشف ألعاب الأركيد والسباق والألغاز وثلاثية الأبعاد.</p></div><a class="btn-primary" href="./games/extra-library/index.html" target="_blank" rel="noopener" data-i18n="openExtra">افتح المكتبة ←</a></section>
+
+<section class="section mini-section"><div class="section-head"><div><small data-i18n="comingToLibrary">قريبًا في مكتبتك</small><h2 data-i18n="moreChallenges">المزيد من التحديات</h2><p data-i18n="expandLibrary">هذه النسخة تتضمن ألعابًا أصلية قابلة للعب، ويمكن توسيع المكتبة لاحقًا.</p></div></div><div class="coming-grid"><div>🚗 <b>سباق السيارات</b><small data-i18n="comingSoon">قريبًا</small></div><div>⚽ <b data-i18n="football">كرة القدم</b><small data-i18n="comingSoon">قريبًا</small></div><div>🧱 <b data-i18n="platform">عالم المنصات</b><small data-i18n="comingSoon">قريبًا</small></div></div></section>
 </main>
 
-<footer><a class="logo" href="#"><span class="logo-icon">GZ</span><span>GAME<span>ZONE</span></span></a><p>منصتك للألعاب الممتعة على المتصفح.</p><small>© <span id="year"></span> GameZone — مشروع مستقل.</small></footer>
+<section class="info-section" id="about"><div class="section-head"><div><small data-i18n="aboutEyebrow">تعرف علينا</small><h2 data-i18n="aboutTitle">حول GameZone</h2></div></div><p data-i18n="aboutText">GameZone منصة مستقلة تجمع ألعاب متصفح متنوعة في مكان واحد. هدفنا توفير تجربة لعب سهلة وسريعة على الهاتف والحاسوب، دون الحاجة إلى تثبيت.</p><p class="about-note" data-i18n="privacyNote">التقييمات والتعليقات والإعجابات في هذه النسخة تُحفظ محليًا على جهازك، ولا تُشارك تلقائيًا مع بقية اللاعبين.</p></section><section class="info-section faq-section" id="faq"><div class="section-head"><div><small data-i18n="faqEyebrow">نحتاج مساعدتك؟</small><h2 data-i18n="faqTitle">الأسئلة الشائعة</h2></div></div><details><summary data-i18n="faq1q">هل أحتاج إلى تحميل الألعاب؟</summary><p data-i18n="faq1a">لا، الألعاب المضمنة تعمل مباشرة داخل المتصفح.</p></details><details><summary data-i18n="faq2q">هل يعمل الموقع على الهاتف؟</summary><p data-i18n="faq2a">نعم، صُممت الواجهة لتناسب الهواتف والحواسيب، وبعض الألعاب تدعم اللمس.</p></details><details><summary data-i18n="faq3q">هل التقييمات والتعليقات عامة؟</summary><p data-i18n="faq3a">في هذه النسخة تُحفظ على الجهاز والمتصفح الحاليين فقط. تحتاج المشاركة بين اللاعبين إلى خادم وقاعدة بيانات.</p></details><details><summary data-i18n="faq4q">كيف أرسل رأيي في لعبة؟</summary><p data-i18n="faq4a">افتح اللعبة، اختر عدد النجوم، ثم اكتب تعليقك واضغط إرسال.</p></details></section><footer><a class="logo" href="#"><span class="logo-icon">GZ</span><span>GAME<span>ZONE</span></span></a><p data-i18n="footerTagline">منصتك للألعاب الممتعة على المتصفح.</p><div class="footer-brand"><strong>TayNexLabs</strong><span data-i18n="developedBy">Développé par</span> <b>Tayeb Amraoui</b></div><small>© <span id="year"></span> GameZone · TayNexLabs</small></footer>
 
 <div class="game-modal" id="gameModal" aria-hidden="true">
  <div class="modal-shade" data-close="1"></div>
@@ -65,7 +67,7 @@
   <header class="game-top"><div><small id="modalCategory">لعبة</small><h2 id="modalTitle">اسم اللعبة</h2></div><div class="game-top-actions"><button id="fullscreenBtn" title="ملء الشاشة">⛶</button><button id="closeModal" title="إغلاق">×</button></div></header>
   <div class="game-help" id="gameHelp"></div>
   <div class="game-area" id="gameArea"></div>
-  <div class="game-bottom"><span id="gameStatus">استمتع باللعب!</span><button class="btn-small" id="restartBtn">إعادة اللعبة ↻</button></div>
+  <div class="game-bottom"><span id="gameStatus">استمتع باللعب!</span><button class="btn-small" id="restartBtn" data-i18n="restart">إعادة اللعبة ↻</button></div><section class="game-details" id="gameDetails"><h3 data-i18n="aboutGame">معلومات اللعبة</h3><p id="gameDescription"></p><div class="detail-meta"><span><b data-i18n="addedDate">تاريخ الإضافة</b>: <span id="gameAdded"></span></span><span><b data-i18n="ratingLabel">التقييم</b>: <span id="ratingAverage">—</span></span><span><b data-i18n="ratingCount">عدد التقييمات</b>: <span id="ratingCount">0</span></span></div><div class="rating-area"><strong data-i18n="rateGame">قيّم اللعبة</strong><div class="star-rating" id="starRating" role="group" aria-label="Rate game"></div></div><div class="reaction-row"><button id="likeBtn" class="reaction-btn">👍 <span data-i18n="like">إعجاب</span> <b id="likeCount">0</b></button><button id="dislikeBtn" class="reaction-btn">👎 <span data-i18n="dislike">عدم إعجاب</span> <b id="dislikeCount">0</b></button></div><div class="comments-area"><h4 data-i18n="comments">آراء اللاعبين والتعليقات</h4><form id="commentForm"><input id="commentInput" maxlength="240" data-i18n-placeholder="commentPlaceholder" placeholder="اكتب رأيك عن اللعبة..."><button type="submit" data-i18n="sendComment">إرسال</button></form><div id="commentsList" class="comments-list"></div></div><p class="local-data-note" data-i18n="localDataNote">ملاحظة: هذه التفاعلات محفوظة محليًا على هذا الجهاز فقط.</p></section>
  </section>
 </div>
 <script src="app.js"></script>

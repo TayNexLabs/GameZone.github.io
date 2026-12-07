@@ -1,38 +1,19 @@
-# GameZone — Full Starter
+# GameZone
 
-منصة ألعاب عربية تعمل محليًا في المتصفح باستخدام HTML/CSS/JavaScript فقط.
+GameZone is a static browser-games portal prepared for GitHub Pages. It includes the original eight games, the repaired NEON RUSH 3D and ENDLESS RUNNER 3D files, METRO DASH 3D, and a separate library containing 61 additional locally implemented games.
 
-## تشغيل الموقع
-1. فك ضغط `GameZone-Full.zip`.
-2. افتح `index.html` في Chrome أو أي متصفح حديث.
-3. لا يحتاج الموقع إلى تثبيت أو خادم لتجربة الألعاب.
+## Deploy
+Upload the contents of this folder to the root of your GitHub Pages repository. All game paths are relative so the site works from a project subpath.
 
-## الألعاب المتاحة
-- NEON RUSH 3D: لعبة جري ثلاثية الأبعاد من تطوير مستقل، مدمجة داخل إطار معزول وتحمّل Three.js من CDN عند فتح اللعبة.
-- مترو داش: لعبة جري لا نهائي أصلية بأسلوب ألعاب الركض، مع قفز وانزلاق وثلاثة مسارات.
-- مغامرة الفريق: لعبة تعاونية لشخصين على نفس الجهاز.
-- تحدي المضارب: لعبة تنافسية لشخصين.
-- تحدي الذاكرة.
-- إكس أو.
-- 2048.
+## Features
+- Arabic, English, French and Spanish interface languages on the main GameZone page
+- Responsive categories, search and favorites
+- Game information, controls, ratings, likes/dislikes and comments
+- About and FAQ sections
+- Extra library with 61 additional local games
+- Local browser storage for preferences and feedback
 
-## التحكم
-- NEON RUSH 3D: لعبة جري ثلاثية الأبعاد من تطوير مستقل، مدمجة داخل إطار معزول وتحمّل Three.js من CDN عند فتح اللعبة.
-- مترو داش: الأسهم أو WASD، وأزرار اللمس أسفل اللعبة.
-- مغامرة الفريق: اللاعب الأول A/D/W، واللاعب الثاني الأسهم.
-- تحدي المضارب: اللاعب الأول W/S، والثاني ↑/↓.
-- بقية الألعاب: التعليمات داخل نافذة اللعبة.
+## Important
+Ratings, reactions and comments are stored in each visitor's browser using localStorage. They are not shared across visitors. Shared community feedback requires a backend and database. The additional library is a separate page and its interface is currently in English.
 
-## النشر على GitHub Pages
-ارفع الملفات الثلاثة (`index.html`, `style.css`, `app.js`) إلى مستودع GitHub، ثم من Settings > Pages اختر النشر من الفرع الرئيسي والجذر.
-
-## ملاحظات
-- هذه ألعاب أصلية بسيطة مستوحاة من أنواع ألعاب المتصفح، وليست نسخًا من ألعاب Poki أو Subway Surfers ولا تستخدم أصولها أو علاماتها.
-- المفضلة والمظهر محفوظان في المتصفح عبر LocalStorage.
-- لعبة NEON RUSH 3D تستخدم Three.js من jsDelivr؛ يتطلب تشغيلها اتصالًا بالإنترنت. لا يتم تحميلها إلا عند فتح نافذتها لتقليل الحمل على الصفحة الرئيسية.
-- مكتبة الألعاب قابلة للتوسعة بإضافة ملفات ألعاب HTML5 مرخصة ومسموح بإعادة نشرها.
-- الخط يُحمّل من Google Fonts؛ عند انقطاع الإنترنت يستخدم المتصفح خطًا بديلًا.
-
-
-## لعبة Endless Runner 3D
-تمت إضافة لعبة Endless Runner 3D داخل `games/endless-runner/index.html`، وتُحمّل داخل نافذة اللعب عند فتحها فقط. تعتمد مكتبة Three.js على CDN، لذلك يلزم اتصال بالإنترنت عند تشغيل هذه اللعبة. خُفّضت كثافة العرض وأُوقفت الظلال على الشاشات الصغيرة لتخفيف حمل GPU.
+TayNexLabs — Développé par Tayeb Amraoui.
