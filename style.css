@@ -20,3 +20,19 @@ body.light{--bg:#f1f3fa;--surface:#fff;--surface2:#edf0f8;--line:#dce2ef;--text:
 html[dir="ltr"] .header-actions{margin-right:0;margin-left:auto}html[dir="ltr"] .hero-label i{margin-left:0;margin-right:7px}html[dir="ltr"] .chip-top{right:auto;left:4%}html[dir="ltr"] .chip-bottom{left:auto;right:1%}html[dir="ltr"] .duo-banner .btn-primary{margin-right:0;margin-left:auto}
 
 .extra-library-section{display:flex;align-items:center;gap:18px;margin:0 0 42px;padding:20px 23px;border:1px solid #514080;border-radius:18px;background:linear-gradient(105deg,#211b43,#142e45)}.extra-library-art{width:60px;height:60px;display:grid;place-items:center;flex:none;border-radius:16px;background:#a78bfa22;font-size:34px}.extra-library-copy{flex:1}.extra-library-copy small{color:#b49cff;font-size:10px;font-weight:800}.extra-library-copy h2{font-size:18px;margin:2px 0}.extra-library-copy p{font-size:11px;color:#bdc5d9;margin:0}.extra-library-section .btn-primary{white-space:nowrap}.light .extra-library-section{background:linear-gradient(105deg,#eee8ff,#e5f2fa);border-color:#d6d0f2}.light .extra-library-copy p{color:#5c6680}html[dir="ltr"] .extra-library-section{direction:ltr}@media(max-width:600px){.extra-library-section{flex-wrap:wrap;padding:14px;gap:11px}.extra-library-art{width:44px;height:44px;font-size:25px}.extra-library-copy{min-width:calc(100% - 60px)}.extra-library-copy h2{font-size:14px}.extra-library-copy p{font-size:9px}.extra-library-section .btn-primary{margin-left:auto;margin-right:auto}}
+/* Unified TayNexLabs catalogue and below-the-fold game information */
+.cover-extra{background:linear-gradient(135deg,#182d52,#573a8c)}
+.category-row-extra{margin-top:-7px;margin-bottom:20px}
+.how-to-play{margin:12px 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.how-to-play strong{font-size:12px;color:var(--text)}
+.how-to-play p{margin:6px 0 0;font-size:11px;line-height:1.8;color:var(--muted)}
+.report-area{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.report-area h4{margin:0 0 6px;font-size:13px}
+.report-area>p,.report-area small{font-size:10px;line-height:1.7;color:var(--muted)}
+.report-area form{display:grid;gap:8px}
+.report-area textarea{width:100%;min-height:105px;resize:vertical;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font:inherit;font-size:12px}
+.report-area form button{justify-self:start;border:0;border-radius:9px;background:#7652d7;color:#fff;padding:9px 17px;font:inherit;font-size:11px;font-weight:800}
+.report-area form button:hover{background:#8868e8}
+.report-area small{display:block}
+.game-details{scroll-margin-top:12px}
+@media(max-width:600px){.category-row-extra{gap:6px}.category-row-extra .cat{font-size:9px;padding:7px 9px}.report-area textarea{font-size:11px}}
